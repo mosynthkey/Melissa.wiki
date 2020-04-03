@@ -16,7 +16,7 @@
 - The + and - buttons allow you to adjust the loop start and end points by +/- 0.1 seconds. Hold the shift key while clicking to adjust by +/- 1 second.
 - Click the reset button to set the loop range to the entire song.
 
-# Browse
+# File browser
 - Browse for the file you want to play and double click to load it.
 
 # Playlist
