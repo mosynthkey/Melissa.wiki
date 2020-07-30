@@ -27,7 +27,7 @@
 - By clicking the marker while holding down the shift key, you can set the loop range to 3 seconds before and after the marker's position.
 
 # 2. Song / Pitch<a name="2"></a>
-- The song information is displayed.
+- The loaded song information is displayed.
 - Pitch : Allows you to change the pitch in semitones.
 
 # 3. Loop<a name="3"></a>
@@ -44,16 +44,16 @@
 - You can also change the playback speed by selecting it from the presets list.
 
 # 5. Metronome<a name="5"></a>
-- You can adjust the metronome in this section. Current song's BPM is measured automatically.
+- You can adjust the metronome in this section. Current loaded song's BPM is measured automatically.
 - You can turn on the metronome by using the top-left toggle button.
 ## BPM
-- Current BPM is displayed. Use -+ buttons besides to adjust.
+- Current BPM is displayed. Use + and - buttons beside to adjust.
 - By clicking "Edit" button, you can change the BPM by inputing a value directly or using tap tempo button.
 ## Accent
-- The metronome is accented at each set count.
+- The metronome is accented at the interval of the set value.
 ## Accent Position
 - By setting this correctly, you can play the song and the metronome in sync. 
-- While playing the song, click "Set" button on the accent position of the song to set this.
+- While playing the song, click "Set" button on the accent position of the song.
 
 # 6. Equalizer<a name="6"></a>
 - You can turn on the equalizer by using the top-left toggle button.
@@ -75,18 +75,18 @@
 
 # 8. File browser / Playlist / History<a name="8"></a>
 ## File browser
-Browse for the file you want to play and double click to load it.
+- Browse for the file you want to play and double click to load it.
 ## Playlist
-You can manage several songs as a playlist. Select a playlist from the drop down menu and add songs with buttons below the list.
-Playlists can be added, removed, or renamed from buttons beside the combobox.
+- You can manage several songs as a playlist. Select a playlist from the drop down menu and add songs with buttons below the list.
+- Playlists can be added, removed, or renamed from buttons beside the combobox.
 ## History
-Displays the previously loaded files. Load a song from the list by double clicking.
+- Displays the previously loaded files. Load a song from the list by double clicking.
 
 # 9. Practice list / Marker / Memo<a name="9"></a>
 ## Practice List
-You can save the loop section and playback speed of a song with a name.
-After adjusting the loop section and playback speed with the controls above, press the (+) button to add it to the practice list.
-Double-click an item in the list to apply its settings. You can also overwrite or delete settings by right-clicking.
+- You can save the loop section and playback speed of a song with a name.
+- After adjusting the loop section and playback speed with the controls above, press the (+) button to add it to the practice list.
+- Double-click an item in the list to apply its settings. You can also overwrite or delete settings by right-clicking.
 
 ## Marker<a name="marker"></a>
 - You can put markers on several points in a song.
@@ -103,6 +103,7 @@ Double-click an item in the list to apply its settings. You can also overwrite o
 - Space: Toggle play/pause.
 - “A” : Set the current playback position as the loop start position.
 - “B” : Set the current playback position as the loop end position.
+- "M" : Put a marker on the current playback position.
 - “,” : Set the playback position to the loop start position.
 - ←  Rewind 1 second
 - →  Fast forward 1 second 
