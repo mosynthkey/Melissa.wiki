@@ -1,52 +1,105 @@
+# Melissa Version 2.0.0 Manual
+
 ![Melissa](./Images/English.png)
 
-[1. Waveform view](#1)<br>
-[2. Volume / Pitch / Playback speed](#2)<br>
-[3. Loop settings](#3)<br>
-[4. File browser section](#4)<br>
-[5. 5. Practice list, Memo](#5)<br>
-[6. Menu](#6)<br>
-[7. Shortcut keys](#7)<br>
-[8. Other](#8)<br>
+[1. Waveform / Marker](#1)<br>
+[2. Song / Pitch](#2)<br>
+[3. Loop](#3)<br>
+[4. Playback speed](#4)<br>
+[5. Metronome](#5)<br>
+[6. Equalizer](#6)<br>
+[7. Volume / Mixer](#7)<br>
+[8. File browser / Playlist / History](#8)<br>
+[9. Practice list / Marker / Memo](#９)<br>
+[10. Menu](#10)<br>
+[11. Shortcut keys](#11)<br>
+[12. Others](#12)<br>
 
-# 1. Waveform view<a name="1"></a>
-- Click to set the playback position.
-- Drag to set the loop range.
+# 1. Waveform / Marker<a name="1"></a>
+## Playback position / Loop range
+- Left-click on the waveform to set the playback position.
+- Drag over the waveform to set the loop range.
+- Drag the ends of the selection to adjust the loop range.
+## Marker
+[About marker](#marker)
+- By right-clicking on the waveform, a marker will be placed at the clicked location.
+- By clicking the marker, you can set the playback position to the marker position.
+- By clicking the marker while holding down the shift key, you can set the loop range to 3 seconds before and after the marker's position.
 
-# 2. Volume / Pitch / Playback speed<a name="2"></a>
-- Volume: How loud the audio will be played back. Double click to reset to the default value. 
-- Pitch: Allows you to change the pitch in semitones.
-- Speed: Adjust the playback speed in increments of 1%. Press the shift key to change the increment to 10%.
+# 2. Song / Pitch<a name="2"></a>
+- The song information is displayed.
+- Pitch : Allows you to change the pitch in semitones.
 
-# 3. Loop settings<a name="3"></a>
-- Automatically set the loop start or end point to the current playback position by pressing the A or B button, respectively.
+# 3. Loop<a name="3"></a>
+- A Button : Sets the current playback position to the start of the loop.
+- B Button : Sets the current playback position to the end of the loop.
 - The + and - buttons allow you to adjust the loop start and end points by +/- 0.1 seconds. Hold the shift key while clicking to adjust by +/- 1 second.
-- Click the reset button to set the loop range to the entire song.
+- ← Button : Reset the start of the loop.
+- → button : Reset the end of the loop.
+- Reset button: Sets the loop range to the entire song.
 
-# 4. File browser section<a name="4"></a>
+# 4. Playback speed<a name="4"></a>
+- You can change the playback speed without changing the pitch.
+- Speed : Adjust the playback speed in increments of 1%. Press the shift key to change the increment to 10%.
+- You can also change the playback speed by selecting it from the presets list.
+
+# 5. Metronome<a name="5"></a>
+- You can adjust the metronome in this section. Current song's BPM is measured automatically.
+- You can turn on the metronome by using the top-left toggle button.
+## BPM
+- Current BPM is displayed. Use -+ buttons besides to adjust.
+- By clicking "Edit" button, you can change the BPM by inputing a value directly or using tap tempo button.
+## Accent
+- The metronome is accented at each set count.
+## Accent Position
+- By setting this correctly, you can play the song and the metronome in sync. 
+- While playing the song, click "Set" button on the accent position of the song to set this.
+
+# 6. Equalizer<a name="6"></a>
+- You can turn on the equalizer by using the top-left toggle button.
+- Use the frequency knob, gain and Q knob to adjust the equalizer.
+
+# 7. Volume / Mixer<a name="7"></a>
+## Output
+1. Original : Plays normally.
+1. L - L : Plays only the left channel of the song for both left and right channels.
+1. R - R : Plays only the right channel of the song for both left and right channels.
+1. Center Cancel : Plays with center canceling.
+## Music slider
+- How loud the audio will be played back. 
+- Double click to reset to the default value.
+## Middle slider
+- You can change the balance of music and metronome volume.
+## Metronome slider
+- Adjust the metronome volume
+
+# 8. File browser / Playlist / History<a name="8"></a>
 ## File browser
-- Browse for the file you want to play and double click to load it.
-
+Browse for the file you want to play and double click to load it.
 ## Playlist
-- You can manage several songs as a playlist. Select a playlist from the drop down menu and add songs with the (+) button.
-- Playlists can be added, removed, or renamed from the menu button next to the drop down menu.
-
+You can manage several songs as a playlist. Select a playlist from the drop down menu and add songs with buttons below the list.
+Playlists can be added, removed, or renamed from buttons beside the combobox.
 ## History
-- Displays the previously loaded files. Load a song from the list by double clicking.
+Displays the previously loaded files. Load a song from the list by double clicking.
 
-# 5. Practice list, Memo<a name="5"></a>
+# 9. Practice list / Marker / Memo<a name="9"></a>
 ## Practice List
-- You can save the loop section and playback speed of a song with a name. 
-- After adjusting the loop section and playback speed with the controls above, press the (+) button to add it to the practice list.
-- Double-click an item in the list to apply its settings. You can also overwrite or delete settings by right-clicking.
+You can save the loop section and playback speed of a song with a name.
+After adjusting the loop section and playback speed with the controls above, press the (+) button to add it to the practice list.
+Double-click an item in the list to apply its settings. You can also overwrite or delete settings by right-clicking.
+
+## Marker<a name="marker"></a>
+- You can put markers on several points in a song.
+- By using markers, you can easily set the playback position and the loop range.
+- You can input memo by double-clicking on the "Memo" field. This memo is also displayed above the waveform view.
 
 ## Memo
 - Use this to save notes about the song. It is convenient for entering chord progressions, notes, lyrics, etc. The contents are automatically saved.
 
-# 6. Menu<a name="6"></a>
+# 10. Menu<a name="10"></a>
 - You can change audio device settings, check for updates, and check the version by clicking this menu button.
 
-# 7. Shortcut keys<a name="7"></a>
+# 11. Shortcut keys<a name="11"></a>
 - Space: Toggle play/pause.
 - “A” : Set the current playback position as the loop start position.
 - “B” : Set the current playback position as the loop end position.
@@ -54,6 +107,6 @@
 - ←  Rewind 1 second
 - →  Fast forward 1 second 
 
-# 8. Other<a name="8"></a>
+# 12. Others<a name="12"></a>
 - You can load files by dropping a compatible file in the window.
 - Drop multiple files to make a playlist of them.
