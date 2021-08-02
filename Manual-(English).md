@@ -20,6 +20,7 @@
 - Left-click on the waveform to set the playback position.
 - Drag over the waveform to set the loop range.
 - Drag the ends of the selection to adjust the loop range.
+
 ## Marker
 [About marker](#marker)
 - By right-clicking on the waveform, a marker will be placed at the clicked location.
@@ -28,19 +29,19 @@
 
 # 2. Song / Pitch<a name="2"></a>
 - The loaded song information is displayed.
-- Pitch : Allows you to change the pitch in semitones.
+- Pitch : Allows you to change the pitch in semitones. Hold the shift key while clicking to adjust by +/- 0.1 semitone.
 
 # 3. Loop<a name="3"></a>
+- The + and - buttons allow you to adjust the loop start and end points by +/- 1 seconds. Hold the shift key while clicking to adjust by +/- 0.1 second.
 - A Button : Sets the current playback position to the start of the loop.
 - B Button : Sets the current playback position to the end of the loop.
-- The + and - buttons allow you to adjust the loop start and end points by +/- 0.1 seconds. Hold the shift key while clicking to adjust by +/- 1 second.
 - ← Button : Reset the start of the loop.
 - → button : Reset the end of the loop.
 - Reset button: Sets the loop range to the entire song.
 
 # 4. Playback speed<a name="4"></a>
 - You can change the playback speed without changing the pitch.
-- Speed : Adjust the playback speed in increments of 1%. Press the shift key to change the increment to 10%.
+- Speed : Adjust the playback speed in increments of 1%.
 - You can also change the playback speed by selecting it from the presets list.
 
 # 5. Metronome<a name="5"></a>
@@ -97,16 +98,16 @@
 - Use this to save notes about the song. It is convenient for entering chord progressions, notes, lyrics, etc. The contents are automatically saved.
 
 # 10. Menu<a name="10"></a>
-- You can change audio device settings, check for updates, and check the version by clicking this menu button.
+- "About Melissa": You can check the version information.
+- "Manual" : You can open this page.
+- "Check for updates": You can check if the latest version has been released.
+- "Audio/MIDI Settings" : You can select the device for audio output and MIDI device for shortcut.
+- "Shortcut Settings: You can check and set the shortcut settings.
+- "Appearance: You can change the appearance
+- "Tweet": You can open a browser to tweet about Melissa.
 
 # 11. Shortcut keys<a name="11"></a>
-- Space: Toggle play/pause.
-- “A” : Set the current playback position as the loop start position.
-- “B” : Set the current playback position as the loop end position.
-- "M" : Put a marker on the current playback position.
-- “,” : Set the playback position to the loop start position.
-- ←  Rewind 1 second
-- →  Fast forward 1 second 
+- You can check it from the menu (#10).
 
 # 12. Others<a name="12"></a>
 - You can load files by dropping a compatible file in the window.
