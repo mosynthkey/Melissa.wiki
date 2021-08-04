@@ -1,4 +1,4 @@
-# Melissa Version 2.0.0 Manual
+# Melissa Version 2.5.1 Manual
 
 ![Melissa](./Images/English.png)
 
