@@ -1,4 +1,4 @@
-# Melissa Version 2.5.1 Manual
+# Melissa Version 2.5.2 Manual
 
 ![Melissa](./Images/English.png)
 
@@ -41,7 +41,7 @@
 
 # 4. Playback speed<a name="4"></a>
 - You can change the playback speed without changing the pitch.
-- Speed : Adjust the playback speed in increments of 1%.
+- Speed : Adjust the playback speed in increments of 1%. Hold the shift key while clicking to adjust by +/- 10 %.
 - You can also change the playback speed by selecting it from the presets list.
 
 # 5. Metronome<a name="5"></a>
