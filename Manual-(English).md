@@ -1,4 +1,4 @@
-# Melissa Version 3.0.0 Manual
+# Melissa Version 3.2.0 Manual
 
 ![Melissa](./Images/English.png)
 
@@ -14,9 +14,10 @@
 [10. Volume / Mixer](#10)<br>
 [11. File browser / Playlist / History](#11)<br>
 [12. Practice list / Marker / Memo](#12)<br>
+[13. Export](#13)<br>
 
-[13. Shortcut keys](#13)<br>
-[14. Others](#14)<br>
+[14. Shortcut keys](#14)<br>
+[15. Others](#15)<br>
 
 # 1. Menu<a name="1"></a>
 - "About Melissa": You can check the version information.
@@ -28,10 +29,12 @@
 - "Tweet": You can open a browser to tweet about Melissa.
 
 # 2. Menu<a name="2"></a>
-- 
+- You can control playback in this section.
+- Clicking the left icon toggles between "repeat one song" and "play along playlist".
 
-# 3. Menu<a name="3"></a>
-- 
+# 3. Audio device / Volume<a name="3"></a>
+- Move the slider to set the overall volume. 
+- Click the speaker icon to open the audio output device settings.
 
 # 4. Waveform / Marker<a name="4"></a>
 ## Playback position / Loop range
@@ -115,9 +118,12 @@
 ## Memo
 - Use this to save notes about the song. It is convenient for entering chord progressions, notes, lyrics, etc. The contents are automatically saved.
 
-# 13. Shortcut keys<a name="13"></a>
+# 13. Export<a name="14"></a>
+- You can export current playback settings as WAV or OGG file.
+
+# 14. Shortcut keys<a name="14"></a>
 - You can check it from the menu (#10).
 
-# 14. Others<a name="14"></a>
+# 15. Others<a name="15"></a>
 - You can load files by dropping a compatible file in the window.
 - Drop multiple files to make a playlist of them.
