@@ -15,7 +15,6 @@
 [11. File browser / Playlist / History](#11)<br>
 [12. Practice list / Marker / Memo](#12)<br>
 [13. Export](#13)<br>
-
 [14. Shortcut keys](#14)<br>
 [15. Others](#15)<br>
 
@@ -118,7 +117,7 @@
 ## Memo
 - Use this to save notes about the song. It is convenient for entering chord progressions, notes, lyrics, etc. The contents are automatically saved.
 
-# 13. Export<a name="14"></a>
+# 13. Export<a name="13"></a>
 - You can export current playback settings as WAV or OGG file.
 
 # 14. Shortcut keys<a name="14"></a>
